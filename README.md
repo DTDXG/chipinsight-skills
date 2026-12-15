@@ -1,4 +1,4 @@
-# ChipInsight Agent Skills (`chip-part-lookup`)
+# IC Price Trends, Stock & Pin-to-Pin Lookup (`chip-part-lookup`)
 
 [![Agent Skills](https://img.shields.io/badge/Agent_Skills-SKILL.md-0f766e)](https://agentskills.io)
 [![Zero Dependencies](https://img.shields.io/badge/Python_3-Zero_Dependencies-2563eb)](#quick-install)
@@ -64,7 +64,7 @@ git clone https://github.com/DTDXG/chipinsight-skills.git
 ## Need 100-Part Excel BOM Audit, EOL Checks, or Full-Market Radars?
 - **Web BOM Checker (Free up to 100 parts after sign-in)**: https://chip.suntaim.com/bom
 - **Daily Semiconductor Market Pulse (6-OEM Breadth & 3-Day Consecutive Movers)**: https://chip.suntaim.com/daily
-- **ChipInsight Pro Skill (Excel BOM Audit + RMB Savings Calculator + EOL Warnings + Reverse China P2P Sales Leads)**: Available on Tencent WorkBuddy Skill Marketplace (search `芯数洞察 Pro`).
+- **ChipInsight Pro Skill (Excel BOM Audit + RMB Savings Calculator + EOL Warnings + Reverse China P2P Sales Leads)**: Available on Tencent WorkBuddy Skill Marketplace (search `芯片价格趋势·BOM审计与国产替代Pro`).
 
 ---
 

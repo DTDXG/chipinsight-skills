@@ -1,11 +1,11 @@
 ---
 name: chip-part-lookup
-display_name: "芯数洞察 · 芯片行情与国产替代速查"
-display_name_en: "ChipInsight IC Market & P2P Cross-Ref Lookup"
+display_name: "芯片行情趋势与国产替代查询"
+display_name_en: "IC Price Trends, Stock & Pin-to-Pin Lookup"
 description: "Query real-time semiconductor market signals, 12-month price percentiles, supply-demand status, and China Pin-to-Pin cross-references across 95,000+ active IC parts (TI, ST, ADI, Infineon, NXP, etc.), plus quick 5-part BOM screening."
 description_zh: "查询 9.5 万+ 颗主流芯片（TI/ST/ADI/英飞凌/NXP等）的估算参考价、7日涨跌、12个月价格分位、供需状态与在产国产 Pin-to-Pin 替代型号，支持单料号速查及 5 颗以内简易 BOM 体检。"
 description_en: "Query modeled reference prices, 7-day price/stock changes, 12-month price percentiles, supply-demand status, and active China Pin-to-Pin alternatives across 95,000+ ICs, plus quick 5-part BOM checks."
-version: "1.0.0"
+version: "1.0.1"
 author: "芯数洞察 ChipInsight"
 examples_zh:
   - "查一下 STM32F103RCT6 最近的价格水位和国产 Pin-to-Pin 替代方案"
